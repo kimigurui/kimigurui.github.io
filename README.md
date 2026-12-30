@@ -1,1 +1,1 @@
-# kimigurui.github.io
+© 2026 Kimigurui. All rights reserved.
